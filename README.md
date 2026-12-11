@@ -108,6 +108,17 @@ LiveReload.addListener('reloadEvent', (event) => {
 
 ## API
 
+<!-- capgo-related-plugins:start -->
+## Related Capgo Plugins
+
+### Need more features? Full-suite Capgo plugins
+
+This plugin is a focused, lightweight package. If you need a broader native feature set in one plugin:
+
+- [`@capgo/capacitor-updater`](https://github.com/Cap-go/capacitor-updater) ([docs](https://capgo.app/docs/)) — Need more than Reloading WebView bundles and files remotely on device? `@capgo/capacitor-updater` includes this plus Production OTA distribution, persistent cached bundles, delta updates, channels, rollback safety, and encryption.
+
+<!-- capgo-related-plugins:end -->
+
 <docgen-index>
 
 * [`configureServer(...)`](#configureserver)
